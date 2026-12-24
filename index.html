@@ -9,71 +9,8 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Cpath d='M36 10 18 36h12l-2 18 18-26H34z' fill='%23fff'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="screens.css">
-  <link rel="stylesheet" href="gate.css">
 </head>
-<body class="gate-locked">
-
-  <!-- ================= CỔNG ĐĂNG NHẬP (2 NGƯỜI · 6 NGÀY) ================= -->
-  <div id="gate" class="gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
-    <div class="gate-card">
-      <div class="gate-brand">
-        <span class="gate-logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
-        <div>
-          <b>Ôn thi TBVTĐC</b>
-          <small>Khu vực ôn tập riêng · 2 người · 6 ngày</small>
-        </div>
-      </div>
-
-      <div id="gateChecking" class="gate-pane">
-        <div class="gate-spinner" aria-hidden="true"></div>
-        <p class="gate-muted">Đang kiểm tra phiên đăng nhập…</p>
-        <noscript><p class="gate-error">Trình duyệt cần bật JavaScript để vào ôn tập.</p></noscript>
-      </div>
-
-      <div id="gateLogin" class="gate-pane" hidden>
-        <h1 id="gateTitle" class="gate-title">Đăng nhập để ôn tập</h1>
-        <p class="gate-sub">Chỉ 2 tài khoản được cấp mới vào được. Phiên ôn tập kết thúc lúc <b id="gateDeadline">—</b>.</p>
-        <form id="gateForm" class="gate-form" novalidate>
-          <label class="gate-field">
-            <span>Tài khoản</span>
-            <input id="gateUser" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Tên đăng nhập" required>
-          </label>
-          <label class="gate-field">
-            <span>Mật khẩu</span>
-            <input id="gatePass" name="password" type="password" autocomplete="current-password" placeholder="••••-••••-••••" required>
-          </label>
-          <p class="gate-error" id="gateError" role="alert" hidden></p>
-          <button class="btn btn-primary btn-lg btn-block" id="gateSubmit" type="submit">Vào ôn tập</button>
-        </form>
-        <div class="gate-countdown">
-          <span class="gate-clock" aria-hidden="true">⏳</span>
-          <div><small>Thời gian còn lại</small><b id="gateRemain">—</b></div>
-        </div>
-      </div>
-
-      <div id="gateBlocked" class="gate-pane" hidden>
-        <div class="gate-big-ic" id="gateBlockedIc" aria-hidden="true">🔒</div>
-        <h1 class="gate-title" id="gateBlockedTitle">Đã khóa</h1>
-        <p class="gate-sub" id="gateBlockedMsg"></p>
-        <button class="btn btn-ghost btn-block" id="gateBackBtn" type="button" hidden>Đăng nhập tài khoản khác</button>
-      </div>
-
-      <p class="gate-foot">Ôn tập TBVTĐC · 65 câu trắc nghiệm · Phiên riêng tư</p>
-    </div>
-  </div>
-
-  <!-- Hộp thoại xác nhận kết thúc (đặt ngoài #gate để hiển thị được khi đã đăng nhập) -->
-  <div class="gate-modal" id="gateFinishModal" hidden>
-    <div class="gate-modal-card" role="alertdialog" aria-modal="true" aria-labelledby="gateFinishTitle">
-      <span class="gate-warn-ic" aria-hidden="true">⚠️</span>
-      <h2 id="gateFinishTitle">Kết thúc ôn tập?</h2>
-      <p>Tài khoản <b id="gateFinishWho"></b> sẽ bị <b>khóa vĩnh viễn</b> trên trình duyệt này và không thể đăng nhập lại. Bạn chắc chắn đã ôn xong chứ?</p>
-      <div class="gate-modal-actions">
-        <button class="btn btn-ghost" id="gateFinishCancel" type="button">Chưa, ôn tiếp</button>
-        <button class="btn btn-danger" id="gateFinishOk" type="button">Kết thúc &amp; khóa</button>
-      </div>
-    </div>
-  </div>
+<body>
 
   <!-- ================= SVG ICONS ================= -->
   <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
@@ -413,6 +350,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="gate.js"></script>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>

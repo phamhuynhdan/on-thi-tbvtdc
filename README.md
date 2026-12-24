@@ -4,16 +4,8 @@ Web ôn thi trắc nghiệm theo phong cách Azota cho đề `ThietBiDauCuoi.pdf
 
 ## Cách mở
 
-- **Trên điện thoại / máy tính (có mạng):** mở link `https://phamhuynhdan.github.io/on-thi-tbvtdc/` rồi đăng nhập bằng tài khoản được cấp.
+- **Trên điện thoại / máy tính (có mạng):** mở link `https://phamhuynhdan.github.io/on-thi-tbvtdc/` — **vào học ngay, không cần đăng nhập**.
 - **Trực tiếp trên máy (không cần mạng):** mở file **`index.html`** bằng trình duyệt (Chrome / Edge / Cốc Cốc / Firefox). Không cần cài đặt, không cần chạy server.
-
-## Cổng đăng nhập (2 người · 6 ngày)
-
-- Chỉ **2 tài khoản** (`dan` và `ban`) đăng nhập được; mật khẩu do người tạo web cấp riêng (xem file `MAT-KHAU-ON-THI.txt` trên Desktop, **không** đưa file này lên mạng).
-- Phiên ôn tập dùng chung một hạn chót: **18:30 ngày 30/12/2026 (giờ Việt Nam)**, tính từ lúc tạo web. Hết hạn, web tự khóa và không đăng nhập lại được.
-- Nút **Kết thúc ôn tập** trên thanh trên cùng sẽ khóa vĩnh viễn tài khoản đó **trên trình duyệt đang dùng** (muốn ôn tiếp trên máy khác thì đăng nhập lại bình thường trước hạn).
-- Dữ liệu ôn tập (lịch sử, tiến độ, bài đang làm, giao diện sáng/tối) được **tách riêng cho từng tài khoản**, lưu trong localStorage của trình duyệt.
-- Lưu ý: đây là web tĩnh, lớp cổng đăng nhập nằm ở phía trình duyệt (mục đích là để khu vực ôn tập riêng tư, không phải bảo mật tuyệt đối). Giờ hết hạn được đối chiếu với giờ máy chủ khi mở qua mạng.
 
 ## Tính năng
 
@@ -44,11 +36,9 @@ Web ôn thi trắc nghiệm theo phong cách Azota cho đề `ThietBiDauCuoi.pdf
 
 ```
 web-on-thi/
-├── index.html      # Khung giao diện + cổng đăng nhập
+├── index.html      # Khung giao diện
 ├── style.css       # Giao diện nền, trang chủ, modal
 ├── screens.css     # Giao diện phòng thi, kết quả, luyện tập, ngân hàng, lịch sử
-├── gate.css        # Giao diện cổng đăng nhập, khóa tài khoản, nút tài khoản trên topbar
-├── gate.js         # Logic cổng: đăng nhập, hạn 6 ngày, kết thúc & khóa, tách dữ liệu theo tài khoản
 ├── questions.js    # Dữ liệu 65 câu hỏi + đáp án + giải thích + chủ đề
 ├── app.js          # Toàn bộ logic (thi, chấm điểm, lưu trữ, điều hướng)
 ├── assets/
@@ -62,8 +52,8 @@ web-on-thi/
 
 ## Ghi chú về dữ liệu
 
-- Bài làm, lịch sử và tiến độ được lưu trong **localStorage** của trình duyệt, tách riêng theo tài khoản với tiền tố `tbvtdc_u_<tài khoản>__tbvtdc_*`; trạng thái cổng dùng các khóa `tbv_gate_*`. Không có dữ liệu bài làm nào gửi lên mạng.
-- Đổi trình duyệt / xóa dữ liệu duyệt web sẽ mất lịch sử. Muốn ôn lại từ đầu: vào **Lịch sử làm bài** → **Xóa lịch sử**, hoặc xóa dữ liệu trang web trong trình duyệt.
+- Bài làm, lịch sử và tiến độ được lưu trong **localStorage** của trình duyệt (khóa `tbvtdc_*`), không có dữ liệu nào gửi lên mạng. Mỗi người dùng trên thiết bị/trình duyệt của mình sẽ có tiến độ riêng.
+- Đổi trình duyệt / xóa dữ liệu duyệt web sẽ mất lịch sử. Muốn xóa toàn bộ dữ liệu ôn tập: vào **Lịch sử làm bài** → **Xóa lịch sử**, hoặc xóa dữ liệu trang web trong trình duyệt.
 - Đáp án theo đáp án của bộ đề gốc. Một số câu mang tính "key" theo giáo trình, đã ghi rõ trong phần giải thích: câu **6** (repeater tái tạo tín hiệu), **13** (bridge chia nhỏ LAN), **24** (bridge chạy CSMA/CD), **28** (hub không nối được các công nghệ Ethernet khác nhau), **32–33** (IP dùng CMOS, Analog dùng CCD), **57** (cáp mạng — thực chất cũng là cáp xoắn đôi UTP), **58** (hub có 1 miền xung đột & 1 miền quảng bá), **65** (MAC — các phương án đều gõ nhầm "Cotrol").
 - Câu 43–45 dùng hình vẽ gốc trích từ PDF; câu 43–45 không trộn đáp án để tránh lỗi với các phương án "Cả a, b, c…", chỉ trộn thứ tự câu.
 

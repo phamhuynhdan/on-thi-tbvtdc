@@ -12,13 +12,11 @@
   const TOPIC_IDS = Object.keys(TOPICS);
   const LS = { hist: 'tbvtdc_history_v1', prog: 'tbvtdc_progress_v1', exam: 'tbvtdc_exam_v1', theme: 'tbvtdc_theme_v1' };
 
-  /* Tiền tố dữ liệu riêng của từng tài khoản (do gate.js đặt trước khi nạp app.js) */
-  const DATA_PREFIX = (typeof window !== 'undefined' && window.__TBV_DATA_PREFIX__) || '';
   function load(key, fallback) {
-    try { const raw = localStorage.getItem(DATA_PREFIX + key); return raw ? JSON.parse(raw) : fallback; } catch (e) { return fallback; }
+    try { const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; } catch (e) { return fallback; }
   }
-  function save(key, val) { try { localStorage.setItem(DATA_PREFIX + key, JSON.stringify(val)); } catch (e) { /* ignore */ } }
-  function remove(key) { try { localStorage.removeItem(DATA_PREFIX + key); } catch (e) { /* ignore */ } }
+  function save(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) { /* ignore */ } }
+  function remove(key) { try { localStorage.removeItem(key); } catch (e) { /* ignore */ } }
   function esc(s) {
     return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   }

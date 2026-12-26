@@ -1,6 +1,7 @@
 /* ============================================================
    Dữ liệu ôn tập: Thiết bị viễn thông đầu cuối (TBVTĐC)
-   Nguồn: ThietBiDauCuoi.pdf — 65 câu trắc nghiệm
+   Nguồn: Ôn tập TBVTDC (Có đáp án).pdf — 65 câu trắc nghiệm
+   (đã đối chiếu, cập nhật câu hỏi và đáp án mới nhất)
    ============================================================ */
 
 const TOPICS = {
@@ -81,9 +82,9 @@ const QUESTIONS = [
   {
     id: 5, topic: "device",
     q: "Thiết bị mạng nào hoạt động với các dữ liệu là các bit (0,1)?",
-    options: ["Hub", "Switch", "Router", "Bridge"],
+    options: ["Repeater", "Switch", "Router", "Bridge"],
     answer: 0,
-    exp: "Hub thuộc tầng vật lý nên chỉ làm việc với tín hiệu/bit (0,1). Bridge/Switch xử lý frame, Router xử lý packet."
+    exp: "Repeater (cũng như Hub – repeater nhiều cổng) hoạt động ở tầng Vật lý (lớp 1) nên chỉ làm việc với tín hiệu/bit (0,1), không đọc địa chỉ MAC/IP. Switch/Bridge xử lý frame, Router xử lý packet."
   },
   {
     id: 6, topic: "device",
@@ -137,7 +138,7 @@ const QUESTIONS = [
   {
     id: 13, topic: "device",
     q: "Thiết bị mạng nào dùng để chia nhỏ đoạn mạng LAN?",
-    options: ["Hub", "Repeater", "Router", "Bridge"],
+    options: ["Hub", "Repeater", "Modem", "Bridge"],
     answer: 3,
     exp: "Bridge chia nhỏ mạng LAN thành các đoạn (segment) nhỏ hơn; mỗi cổng Bridge tạo thành một miền xung đột (collision domain) riêng, giúp giảm đụng độ và tăng hiệu năng mạng."
   },
@@ -242,7 +243,7 @@ const QUESTIONS = [
   {
     id: 28, topic: "device",
     q: "Thiết bị nào không thể kết nối các công nghệ Ethernet khác nhau lại với nhau?",
-    options: ["Switch", "Hub", "Modem", "Bridge"],
+    options: ["Switch", "Hub", "Router", "Bridge"],
     answer: 1,
     exp: "Hub là repeater nhiều cổng, chỉ khuếch đại/tái tạo tín hiệu điện nên các đoạn mạng nối vào phải cùng một công nghệ Ethernet (cùng tốc độ/chuẩn tín hiệu). Bridge và Switch xử lý frame nên có thể kết nối các loại Ethernet khác nhau (10Base-T, 100Base-TX, cáp quang…)."
   },
@@ -250,7 +251,7 @@ const QUESTIONS = [
   /* ---------- CAMERA & ĐẦU GHI HÌNH (29–40) ---------- */
   {
     id: 29, topic: "camera",
-    q: "Công nghệ nào sau đây là công nghệ xử lí ảnh của Camera?",
+    q: "Công nghệ nào sau đây là công nghệ cảm biến ảnh của Camera?",
     options: ["CCD", "CMOS", "NANO", "Cả a, b"],
     answer: 3,
     exp: "CCD (Charge-Coupled Device) và CMOS (Complementary Metal-Oxide-Semiconductor) đều là các công nghệ cảm biến hình ảnh dùng trong camera."
@@ -271,17 +272,17 @@ const QUESTIONS = [
   },
   {
     id: 32, topic: "camera",
-    q: "Công nghệ xử lí ảnh nào sau đây sử dụng cho camera IP?",
+    q: "Công nghệ cảm biến ảnh nào sau đây sử dụng cho camera IP?",
     options: ["CCD", "CDC", "CMOS", "Cả a và c"],
-    answer: 2,
-    exp: "Theo nội dung môn học: camera IP sử dụng cảm biến CMOS; camera Analog sử dụng cảm biến CCD."
+    answer: 3,
+    exp: "Theo đáp án của đề, camera IP có thể sử dụng cả hai công nghệ cảm biến ảnh CCD và CMOS (phương án d – Cả a và c); còn camera Analog truyền thống dùng CCD (xem câu 33)."
   },
   {
     id: 33, topic: "camera",
-    q: "Công nghệ xử lí ảnh nào sau đây sử dụng cho camera Analog?",
+    q: "Công nghệ cảm biến ảnh nào sau đây sử dụng cho camera Analog truyền thống?",
     options: ["CCD", "CDC", "CMOS", "NANO"],
     answer: 0,
-    exp: "Camera Analog dùng cảm biến CCD (Charge-Coupled Device) — công nghệ cảm biến hình ảnh truyền thống cho camera tương tự."
+    exp: "Camera Analog truyền thống dùng cảm biến CCD (Charge-Coupled Device) — công nghệ cảm biến hình ảnh truyền thống cho camera tương tự."
   },
   {
     id: 34, topic: "camera",
@@ -412,10 +413,10 @@ const QUESTIONS = [
   /* ---------- THIẾT BỊ MẠNG tiếp (51–53, 58) ---------- */
   {
     id: 51, topic: "device",
-    q: "Switch hoạt động ở chế độ nào?",
+    q: "Switch hoạt động ở chế độ nào mà Hub không có?",
     options: ["Đơn công", "Bán song công", "Song công", "Cả a, b, c"],
     answer: 2,
-    exp: "Switch hoạt động ở chế độ song công (full duplex): truyền và nhận đồng thời trên mỗi cổng nối tới thiết bị đầu cuối."
+    exp: "Switch hoạt động ở chế độ song công (full duplex): truyền và nhận đồng thời trên mỗi cổng nối tới thiết bị đầu cuối. Hub và Repeater chỉ hoạt động bán song công (half duplex) nên không có chế độ này."
   },
   {
     id: 52, topic: "device",
@@ -436,9 +437,9 @@ const QUESTIONS = [
   {
     id: 54, topic: "camera",
     q: "Để kết nối hệ thống camera gia đình gồm có 6 camera thì đầu ghi hình bao nhiêu kênh có thể được sử dụng?",
-    options: ["4", "8", "12", "Cả b và c"],
-    answer: 3,
-    exp: "Đầu ghi 8 kênh hoặc 12 kênh đều kết nối được 6 camera; loại 4 kênh thì không đủ. Vì vậy cả b và c đều đúng."
+    options: ["4", "8", "16", "Cả b và c"],
+    answer: 1,
+    exp: "Hệ thống có 6 camera nên cần đầu ghi có từ 6 kênh trở lên. Đầu ghi 4 kênh không đủ; đầu ghi 8 kênh là phương án phù hợp (theo đáp án của đề: b) 8)."
   },
   {
     id: 55, topic: "camera",
@@ -457,16 +458,16 @@ const QUESTIONS = [
   {
     id: 57, topic: "camera",
     q: "Đầu ghi hình DVR kết nối với router bằng cách nào?",
-    options: ["Cáp mạng", "Cáp xoắn đôi", "Cáp đồng trục", "Cả a, b, c"],
+    options: ["Cáp mạng", "HDMI", "Cáp đồng trục", "Cả a, b, c"],
     answer: 0,
-    exp: "DVR dùng cổng LAN (RJ45) nối với router bằng cáp mạng. Lưu ý: cáp mạng LAN thực chất chính là cáp xoắn đôi UTP (nên đáp án b cũng cùng bản chất); còn cáp đồng trục chỉ dùng nối camera analog với DVR."
+    exp: "DVR dùng cổng LAN (RJ45) nối với router bằng cáp mạng. HDMI chỉ dùng để xuất hình ảnh ra màn hình/TV, còn cáp đồng trục dùng nối camera analog với DVR."
   },
 
   /* ---------- THIẾT BỊ MẠNG tiếp (58) ---------- */
   {
     id: 58, topic: "device",
     q: "Thiết bị mạng nào chỉ có 1 miền xung đột (collision domain) và miền quảng bá (broadcast domain)?",
-    options: ["Hub", "Repeater", "Switch", "Router"],
+    options: ["Hub", "Bridge", "Switch", "Router"],
     answer: 0,
     exp: "Hub chỉ có 1 collision domain và 1 broadcast domain chung cho tất cả các cổng: tín hiệu nhận ở một cổng được phát ra mọi cổng còn lại."
   },
@@ -517,8 +518,8 @@ const QUESTIONS = [
   {
     id: 65, topic: "basics",
     q: "Địa chỉ MAC của thiết bị máy tính là viết tắt của từ nào sau đây?",
-    options: ["Media Access Cotrol Address", "Medium Access Cotrol Address", "Media Access Cotroller Address", "Media Access Cotrolled Address"],
+    options: ["Media Access Cotrol Address", "Media Access Conection Address", "Media Access Cotroller Address", "Media Access Cotrolled Address"],
     answer: 0,
-    exp: "MAC = Media Access Control Address (địa chỉ điều khiển truy cập phương tiện), dài 48 bit, gắn với card mạng. Các phương án đều bị gõ nhầm chữ “Control”; phương án a đúng nghĩa nhất."
+    exp: "MAC = Media Access Control Address (địa chỉ điều khiển truy cập phương tiện), dài 48 bit, gắn với card mạng. Các phương án đều bị gõ nhầm chữ “Control” (Cotrol / Conection / Cotroller / Cotrolled); phương án a đúng nghĩa nhất."
   }
 ];

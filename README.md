@@ -54,7 +54,7 @@ web-on-thi/
 
 - Bài làm, lịch sử và tiến độ được lưu trong **localStorage** của trình duyệt (khóa `tbvtdc_*`), không có dữ liệu nào gửi lên mạng. Mỗi người dùng trên thiết bị/trình duyệt của mình sẽ có tiến độ riêng.
 - Đổi trình duyệt / xóa dữ liệu duyệt web sẽ mất lịch sử. Muốn xóa toàn bộ dữ liệu ôn tập: vào **Lịch sử làm bài** → **Xóa lịch sử**, hoặc xóa dữ liệu trang web trong trình duyệt.
-- Đáp án theo đáp án của bộ đề gốc `Ôn tập TBVTDC (Có đáp án).pdf`. Một số câu mang tính "key" theo giáo trình, đã ghi rõ trong phần giải thích: câu **6** (repeater tái tạo tín hiệu), **13** (bridge chia nhỏ LAN), **24** (bridge chạy CSMA/CD), **28** (hub không nối được các công nghệ Ethernet khác nhau), **32–33** (camera IP dùng cả CCD và CMOS — đáp án "Cả a và c"; camera Analog truyền thống dùng CCD), **54** (6 camera → đầu ghi 8 kênh), **58** (hub có 1 miền xung đột & 1 miền quảng bá), **65** (MAC — các phương án đều gõ nhầm "Cotrol"/"Conection").
+- Đáp án theo đáp án của bộ đề gốc `Ôn tập TBVTDC (Có đáp án).pdf`. Một số câu mang tính "key" theo giáo trình, đã ghi rõ trong phần giải thích: câu **6** (repeater tái tạo tín hiệu), **13** (bridge chia nhỏ LAN), **24** (bridge chạy CSMA/CD), **28** (hub không nối được các công nghệ Ethernet khác nhau), **32–33** (camera IP dùng cả CCD và CMOS — đáp án "Cả a và c"; camera Analog truyền thống dùng CCD), **58** (hub có 1 miền xung đột & 1 miền quảng bá), **65** (MAC — các phương án đều gõ nhầm "Cotrol"/"Conection").
 - Câu 43–45 dùng hình vẽ gốc trích từ PDF; câu 43–45 không trộn đáp án để tránh lỗi với các phương án "Cả a, b, c…", chỉ trộn thứ tự câu.
 
 ## Cập nhật bản online (GitHub Pages)

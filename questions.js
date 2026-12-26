@@ -438,8 +438,8 @@ const QUESTIONS = [
     id: 54, topic: "camera",
     q: "Để kết nối hệ thống camera gia đình gồm có 6 camera thì đầu ghi hình bao nhiêu kênh có thể được sử dụng?",
     options: ["4", "8", "16", "Cả b và c"],
-    answer: 1,
-    exp: "Hệ thống có 6 camera nên cần đầu ghi có từ 6 kênh trở lên. Đầu ghi 4 kênh không đủ; đầu ghi 8 kênh là phương án phù hợp (theo đáp án của đề: b) 8)."
+    answer: 3,
+    exp: "Hệ thống có 6 camera nên cần đầu ghi có từ 6 kênh trở lên. Đầu ghi 4 kênh không đủ; cả đầu ghi 8 kênh và 16 kênh đều có thể sử dụng (đáp án D: Cả b và c)."
   },
   {
     id: 55, topic: "camera",
